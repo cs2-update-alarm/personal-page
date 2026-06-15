@@ -17,3 +17,21 @@ python -m http.server 4173
 ```
 
 然后访问 `http://localhost:4173`。
+
+## 在线发布
+
+仓库已配置 GitHub Pages 自动部署。每次向 `main` 分支推送更新后，
+`.github/workflows/pages.yml` 会重新生成并发布网站，公开链接保持不变。
+
+发布前可在本地验证精简站点：
+
+```powershell
+node tools/build-site.mjs
+```
+
+首次发布可双击 `publish-github.cmd`。完成一次 GitHub 设备授权后，脚本会：
+
+- 创建公开的 `personal-page` 仓库
+- 推送网站与自动部署工作流
+- 启用 GitHub Pages
+- 等待部署完成并显示固定分享链接

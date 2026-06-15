@@ -16,6 +16,8 @@ venv/
 # Build output and tool caches
 dist/
 build/
+publish/
+xiang-wenhao-portfolio-site.zip
 coverage/
 .cache/
 .parcel-cache/
